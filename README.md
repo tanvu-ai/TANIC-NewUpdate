@@ -6,6 +6,7 @@ Kênh cập nhật chính thức các phần mềm **TANIC Technology**. Kho nà
 |---|---|---|
 | TANIC Multiview | [`multiview/`](multiview/) | `multiview-v…` |
 | TANIC Print | [`print/`](print/) | `print-v…` |
+| BANFERT Kho & Giao hàng | [`banfert/`](banfert/) | `banfert-v…` |
 
 ## Tải bản cài
 
