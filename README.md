@@ -5,6 +5,7 @@ Kênh cập nhật chính thức các phần mềm **TANIC Technology**. Kho nà
 | Ứng dụng | Thư mục | Release |
 |---|---|---|
 | TANIC Multiview | [`multiview/`](multiview/) | `multiview-v…` |
+| TANIC AI Router | [`ai-router/`](ai-router/) | `ai-router-v…` |
 | TANIC Print | [`print/`](print/) | `print-v…` |
 | BANFERT Kho & Giao hàng | [`banfert/`](banfert/) | `banfert-v…` |
 

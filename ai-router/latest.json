@@ -1,0 +1,11 @@
+{
+  "app": "ai-router",
+  "version": "1.0.0",
+  "file": "TANIC-AI-Router-1.0.0-Setup-x64.exe",
+  "url": "https://github.com/tanvu-ai/TANIC-NewUpdate/releases/download/ai-router-v1.0.0/TANIC-AI-Router-1.0.0-Setup-x64.exe",
+  "size": 85140615,
+  "sha256": "a4a78c37eddaf37785e0ab2fe2842000021eb89be8089b9577f9d56b7c7d2fb0",
+  "sha512": "q5Tf4FUIwOSrviQBm/AG3QCh1hx1lm0ThvxA+I5NO920P8GCStltWag0nyKc3scpeI4ncP3bVHGyq2ehuw8Csg==",
+  "releasedAt": "2027-01-01T05:41:10.167Z",
+  "signature": "RvW9CaDbSogQ5MwMqxlUp+tcC6Zy8RVgdXy3yBXX/nXJ1PfKMubTdW9iFV6P4AB7L7DtcYlWYvNp6afanC0gAQ=="
+}

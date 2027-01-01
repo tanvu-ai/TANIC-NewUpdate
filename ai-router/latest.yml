@@ -1,0 +1,8 @@
+version: 1.0.0
+files:
+  - url: https://github.com/tanvu-ai/TANIC-NewUpdate/releases/download/ai-router-v1.0.0/TANIC-AI-Router-1.0.0-Setup-x64.exe
+    sha512: q5Tf4FUIwOSrviQBm/AG3QCh1hx1lm0ThvxA+I5NO920P8GCStltWag0nyKc3scpeI4ncP3bVHGyq2ehuw8Csg==
+    size: 85140615
+path: https://github.com/tanvu-ai/TANIC-NewUpdate/releases/download/ai-router-v1.0.0/TANIC-AI-Router-1.0.0-Setup-x64.exe
+sha512: q5Tf4FUIwOSrviQBm/AG3QCh1hx1lm0ThvxA+I5NO920P8GCStltWag0nyKc3scpeI4ncP3bVHGyq2ehuw8Csg==
+releaseDate: '2027-01-01T05:17:05.794Z'
